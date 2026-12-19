@@ -1,2 +1,2 @@
 # CodeGenAi
-generates code frm english
+Turn your ideas into code.
